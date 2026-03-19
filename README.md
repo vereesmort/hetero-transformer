@@ -22,7 +22,7 @@ Four CSV files from the DECAGON dataset:
 | `bio-decagon-mono.csv` | Individual drug side effects (STITCH, SE ID, SE name) |
 | `bio-decagon-ppi.csv` | Protein-protein interactions (Gene 1, Gene 2) |
 | `bio-decagon-targets.csv` | Drug-protein targets (STITCH, Gene) |
-| `bio-decagon-combo.csv` | Drug combination side effects — **not uploaded here, provide separately** |
+| `bio-decagon-combo.csv` | Drug combination side effects |
 
 ## Installation
 
